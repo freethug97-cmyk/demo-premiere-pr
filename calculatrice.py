@@ -5,7 +5,7 @@ def additionner(a, b):
     return a + b
 
 def soustraire(a, b):
-    """Retourne la diference de a et b."""
+    """Retourne la différence de a et b."""
     return a - b
 
 def multiplier(a, b):
@@ -15,7 +15,7 @@ def multiplier(a, b):
 def diviser(a, b):
     """Retourne le quotient de a et b."""
     if b == 0:
-        return "Erreur : division par zero"
+        return "Erreur : division par zéro"
     return a / b
 
 
